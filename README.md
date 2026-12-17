@@ -218,6 +218,14 @@ Copy `.env.example` → `.env` and adjust. Key variables:
 - `ALLOWED_LOCAL_ROOTS` — comma list, default `/data,/schemas`
 - `FETCH_MAX_BYTES` — size cap for fetched resources (default 50 MiB)
 
+## Repository metadata maintenance
+
+The GitHub description and topics of this repository are maintained centrally
+by the `org-metadata-sync` workflow in
+[semcod/.github](https://github.com/semcod/.github), which runs on its own
+schedule in metadata-only mode. This repository does not need a local trigger
+workflow or an `ORG_SYNC_PAT` secret.
+
 ## License
 
 Licensed under Apache-2.0.
